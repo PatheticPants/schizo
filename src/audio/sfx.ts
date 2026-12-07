@@ -60,7 +60,8 @@ function measure(buffer: AudioBuffer): Pick<Clip, "start" | "gain"> {
   }
   // Keep a few milliseconds of run-up so the attack is not clipped into a click.
   const start = Math.max(0, first / buffer.sampleRate - 0.005);
-  return { start, gain: Math.min(4, 0.9 / peak) };
+  // Generated clips arrive at very different levels, some peaking near 0.05, so the ceiling is generous.
+  return { start, gain: Math.min(20, 0.9 / peak) };
 }
 
 class SoundBoard {
