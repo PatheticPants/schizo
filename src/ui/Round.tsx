@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { sfx } from "../audio/sfx";
 import type { Dossier } from "../game/daily";
-import { normalize, resolve, suggest } from "../game/match";
+import { normalize, suggest } from "../game/match";
 import { LEAD_IN_MS, type Session } from "../game/session";
 import type { Question } from "../game/types";
 import { Fuse } from "./Fuse";
@@ -44,12 +44,13 @@ export function Round({ dossier, session, question, deadline, misses, onAnswer, 
     sfx.play("paper");
   }, []);
 
-  // When the fuse burns out, whatever is in the typewriter is what gets filed.
+  // When the fuse burns out, whatever is in the typewriter is what gets filed,
+  // read exactly as the "Files as" preview and the File it button read it.
   useEffect(() => {
     if (deadline === null) return;
     const id = window.setTimeout(() => {
       const { value, onAnswer, onRedact } = latest.current;
-      const answer = resolve(question, value);
+      const answer = suggest(question, value);
       if (answer) onAnswer(answer.id);
       else onRedact();
     }, Math.max(0, deadline - Date.now()));
