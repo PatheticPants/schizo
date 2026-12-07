@@ -2,6 +2,8 @@
 
 A daily browser trivia game that rewards the most obscure conspiracy lore.
 
+![The briefing, a question, a Truth Nuke reveal and the debrief](docs/screens.jpg)
+
 Five questions a day. Each has one official answer and a handful of theories. Give the official story and you score
 **Sheep**: nothing. Give a theory and you score more the fewer "free thinkers" share it, from **Open Minded** for the
 popular ones up to a **Truth Nuke** for the theory almost nobody says.
