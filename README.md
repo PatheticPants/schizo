@@ -31,7 +31,7 @@ written with the questions, not survey data.
 
 - **Seven desks.** Each weekday belongs to a topic: The Classics, Suspicious Skies, Cryptid Affairs, The Deep State
   Desk, Ancient Mysteries, Celebrity Clone Division and Glitches in the Matrix.
-- **Protocols.** Some days change the rules: Short Fuse (seven seconds, every yield ×1.5) or Last Word (the final
+- **Protocols.** Some days change the rules: Short Fuse (15 seconds instead of 25, every yield ×1.5) or Last Word (the final
   answer counts double).
 - **No repeats.** A desk deals its questions five at a time and reshuffles only when it runs out.
 - **The evidence locker.** Every theory a player uncovers is kept, so there is a collection to complete.
